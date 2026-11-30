@@ -1,0 +1,11 @@
+{
+  "name": "combinado",
+  "version": "1.0.0",
+  "description": "Combinado by Starthrop Dynamics: your schedule, clients, draft quotes, work records and money owed through your own account.",
+  "mcpServers": {
+    "combinado": {
+      "httpUrl": "https://combinado-api.onrender.com/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
